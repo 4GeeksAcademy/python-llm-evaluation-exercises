@@ -2,9 +2,9 @@
 
 # 🐍 Evaluación de LLM en 4Geeks Academy
 
-> Por [@ehiber](https://github.com/ehiber) y [otros colaboradores](https://github.com/4GeeksAcademy/llm-evaluation-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
+> Por [@ehiber](https://github.com/ehiber) y [otros colaboradores](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
 
-_These instructions are also available in [English](https://github.com/4GeeksAcademy/llm-evaluation-exercises/blob/main/README.md) :us:_
+_These instructions are also available in [English](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/blob/main/README.md) :us:_
 
 <!-- endhide -->
 
@@ -30,7 +30,7 @@ _These instructions are also available in [English](https://github.com/4GeeksAca
 
 ## Instalación en un clic (recomendado)
 
-Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/llm-evaluation-exercises).
+Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-llm-evaluation-exercises).
 
 > Cuando VS Code esté abierto, LearnPack debería iniciar automáticamente. Si no ocurre, ejecuta `learnpack start` en la terminal.
 
@@ -48,8 +48,8 @@ pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
 3. Clona este repositorio e inicia los ejercicios:
 
 ```bash
-git clone https://github.com/4GeeksAcademy/llm-evaluation-exercises.git
-cd llm-evaluation-exercises
+git clone https://github.com/4GeeksAcademy/python-llm-evaluation-exercises.git
+cd python-llm-evaluation-exercises
 learnpack start
 ```
 
@@ -73,4 +73,4 @@ Haz clic en **Run** para ejecutar tu `app.py` y en **Test** para evaluarlo.
 
 ## Colaboradores
 
-Gracias a [todos los colaboradores](https://github.com/4GeeksAcademy/llm-evaluation-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/llm-evaluation-exercises/issues/new).
+Gracias a [todos los colaboradores](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/issues/new).

@@ -2,9 +2,9 @@
 
 # 🐍 LLM Evaluation at 4Geeks Academy
 
-> By [@ehiber](https://github.com/ehiber) and [other contributors](https://github.com/4GeeksAcademy/llm-evaluation-exercises/graphs/contributors) at [4Geeks Academy](https://4geeks.com/)
+> By [@ehiber](https://github.com/ehiber) and [other contributors](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/graphs/contributors) at [4Geeks Academy](https://4geeks.com/)
 
-_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/llm-evaluation-exercises/blob/main/README.es.md) :es:_
+_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/blob/main/README.es.md) :es:_
 
 <!-- endhide -->
 
@@ -30,7 +30,7 @@ Is this prompt better than the other one? Learn to answer with numbers: speed, f
 
 ## One-click installation (recommended)
 
-Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/llm-evaluation-exercises).
+Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-llm-evaluation-exercises).
 
 > Once VS Code is open, LearnPack should start automatically. If it doesn't, run `learnpack start` in the terminal.
 
@@ -48,8 +48,8 @@ pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
 3. Clone this repository and start the exercises:
 
 ```bash
-git clone https://github.com/4GeeksAcademy/llm-evaluation-exercises.git
-cd llm-evaluation-exercises
+git clone https://github.com/4GeeksAcademy/python-llm-evaluation-exercises.git
+cd python-llm-evaluation-exercises
 learnpack start
 ```
 
@@ -73,4 +73,4 @@ Click **Run** to execute your `app.py` and **Test** to grade it.
 
 ## Contributors
 
-Thanks to [every contributor](https://github.com/4GeeksAcademy/llm-evaluation-exercises/graphs/contributors). Found a typo or a bug? [Open an issue](https://github.com/4GeeksAcademy/llm-evaluation-exercises/issues/new).
+Thanks to [every contributor](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/graphs/contributors). Found a typo or a bug? [Open an issue](https://github.com/4GeeksAcademy/python-llm-evaluation-exercises/issues/new).
