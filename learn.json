@@ -1,0 +1,35 @@
+{
+  "language": "python3",
+  "slug": "llm-evaluation-exercises",
+  "title": {
+    "us": "LLM Evaluation",
+    "es": "Evaluación de LLM"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to measure the answers of a language model: latency, streaming, format checks, golden sets, cost and comparing prompts.",
+    "es": "8 ejercicios autocorregidos para medir las respuestas de un modelo de lenguaje: latencia, streaming, formato, golden sets, coste y comparación de prompts."
+  },
+  "repository": "https://github.com/4GeeksAcademy/llm-evaluation-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/llm-evaluation-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/llm-evaluation-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}

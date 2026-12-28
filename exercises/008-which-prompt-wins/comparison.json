@@ -1,0 +1,12 @@
+[
+  {"id": 1, "message": "I'm at the airport and my flight is cancelled", "critical": true, "v1_right": true, "v2_right": false},
+  {"id": 2, "message": "Is breakfast included?", "critical": false, "v1_right": true, "v2_right": true},
+  {"id": 3, "message": "I want my money back for the tour", "critical": false, "v1_right": false, "v2_right": true},
+  {"id": 4, "message": "Can I change my seat?", "critical": false, "v1_right": true, "v2_right": true},
+  {"id": 5, "message": "I'm at the hotel door, and nobody opens", "critical": true, "v1_right": true, "v2_right": true},
+  {"id": 6, "message": "You charged me two times", "critical": false, "v1_right": false, "v2_right": true},
+  {"id": 7, "message": "How many suitcases can I take?", "critical": false, "v1_right": true, "v2_right": true},
+  {"id": 8, "message": "We need a room without stairs", "critical": false, "v1_right": true, "v2_right": true},
+  {"id": 9, "message": "The hotel was closed. Who returns my money?", "critical": false, "v1_right": false, "v2_right": false},
+  {"id": 10, "message": "When does my plane leave?", "critical": false, "v1_right": true, "v2_right": true}
+]

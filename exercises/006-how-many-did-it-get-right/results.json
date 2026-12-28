@@ -1,0 +1,11 @@
+[
+  {"id": 3, "category": "REFUND"},
+  {"id": 1, "category": "FLIGHT"},
+  {"id": 2, "category": "HOTEL"},
+  {"id": 5, "category": "HOTEL"},
+  {"id": 4, "category": "FLIGHT"},
+  {"id": 6, "category": "FLIGHT"},
+  {"id": 7, "category": "FLIGHT"},
+  {"id": 9, "category": "HOTEL"},
+  {"id": 8, "category": "HOTEL"}
+]
